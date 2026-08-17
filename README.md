@@ -1,5 +1,11 @@
 # BodegaApp
 
+## Bitácora
+
+- s1: entorno configurado; proyecto ejecutando en Android y Desktop.
+- s2: modelo de dominio (Producto, Categoria) en commonMain con pruebas en verde.
+
+
 > Gestiona pedidos, clientes y fiados de tu bodega o tienda familiar — sin internet, desde tu celular.
 
 ## Problema que resuelve
